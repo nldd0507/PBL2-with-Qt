@@ -1,0 +1,7 @@
+id:EA07
+name:Dantee
+price:21
+discount:0
+genre:RPG
+ageRating:E
+publisher:Electronic Arts

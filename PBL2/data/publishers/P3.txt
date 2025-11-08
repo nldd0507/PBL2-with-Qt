@@ -1,0 +1,4 @@
+id:P3
+sortName:SE
+name:Square Enix
+games:SE1;SE2;

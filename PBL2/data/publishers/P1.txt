@@ -1,0 +1,4 @@
+id:P1
+sortName:EA
+name:Electronic Arts
+games:EA1;EA2;EA03;EA04;EA06;EA07;EA008;

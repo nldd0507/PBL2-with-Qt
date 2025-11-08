@@ -1,0 +1,7 @@
+id:EA06
+name:Dripo
+price:24
+discount:18
+genre:Nanw
+ageRating:HIHI
+publisher:Electronic Arts

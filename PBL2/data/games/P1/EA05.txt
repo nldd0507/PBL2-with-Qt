@@ -1,0 +1,7 @@
+id:EA05
+name:dinnas
+price:24
+discount:21
+genre:Nani
+ageRating:2fwfsdfw
+publisher:Electronic Arts

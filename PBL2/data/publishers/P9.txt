@@ -1,0 +1,4 @@
+id:P9
+sortName:BL
+name:Blizzard
+games:BL1;BL2;

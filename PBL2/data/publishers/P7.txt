@@ -1,0 +1,4 @@
+id:P7
+sortName:BN
+name:Bandai Namco
+games:BN1;BN2;

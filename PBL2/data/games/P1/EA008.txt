@@ -1,0 +1,7 @@
+id:EA008
+name:Rvwax
+price:23
+discount:0
+genre:EWFCS
+ageRating:234s
+publisher:Electronic Arts

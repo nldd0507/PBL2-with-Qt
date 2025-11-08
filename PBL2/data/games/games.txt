@@ -1,0 +1,15 @@
+ID;Name;Price;Discount;Genre;AgeRating;Publisher;
+EA1;FIFA 23;59.99;10;Sports;E;Electronic Arts;
+EA2;NBA 2K23;59.99;15;Sports;E;Electronic Arts;
+EA03;Neuman;54.93;10;RPG;M;Electronic Arts;
+EA04;rivo;34;15;Fighting;M;Electronic Arts;
+EA06;Dripo;24;18;Nanw;HIHI;Electronic Arts;
+EA07;Dantee;21;0;RPG;E;Electronic Arts;
+EA008;Rvwax;23;0;EWFCS;234s;Electronic Arts;
+EA1;FIFA 23;59.99;10;Sports;E;Electronic Arts;
+EA2;NBA 2K23;59.99;15;Sports;E;Electronic Arts;
+EA03;Neuman;54.93;10;RPG;M;Electronic Arts;
+EA04;rivo;34;15;Fighting;M;Electronic Arts;
+EA06;Dripo;24;18;Nanw;HIHI;Electronic Arts;
+EA07;Dantee;21;0;RPG;E;Electronic Arts;
+EA008;Rvwax;23;0;EWFCS;234s;Electronic Arts;

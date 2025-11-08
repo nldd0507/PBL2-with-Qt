@@ -1,0 +1,4 @@
+id:P8
+sortName:NC
+name:NCSoft
+games:NC1;NC2;

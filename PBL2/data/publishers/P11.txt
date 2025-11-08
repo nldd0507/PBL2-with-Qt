@@ -1,0 +1,4 @@
+id:P11
+sortName:FR
+name:FromSoftware
+games:FR1;FR2;
